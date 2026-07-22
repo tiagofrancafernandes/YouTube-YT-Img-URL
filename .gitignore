@@ -20,3 +20,5 @@ dist*
 node_modules
 no*commit
 *.log
+.vite
+dist

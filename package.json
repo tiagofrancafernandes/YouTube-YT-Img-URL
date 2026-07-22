@@ -1,13 +1,34 @@
 {
-  "name": "fetch-yt-img-url",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module"
+    "name": "fetch-yt-img-url",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "test": "vitest run",
+        "test:watch": "vitest"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "devDependencies": {
+        "@iconify/vue": "5.0.1",
+        "prettier": "3.9.6",
+        "vite": "8.1.5",
+        "vite-plugin-vue-devtools": "8.1.5",
+        "vitest": "^3.2.4"
+    },
+    "dependencies": {
+        "@tailwindcss/forms": "^0.5.11",
+        "@tailwindcss/typography": "^0.5.20",
+        "@tailwindcss/vite": "^4.3.3",
+        "@vitejs/plugin-vue": "6.0.8",
+        "tailwindcss": "^4.3.3",
+        "vue": "3.5.40",
+        "vue-router": "4.6.4",
+        "vue3-toastify": "0.2.9"
+    }
 }
