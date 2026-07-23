@@ -27,3 +27,4 @@ no*commit
 *.log
 .vite
 dist
+.vercel
