@@ -5,7 +5,7 @@
             class="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/95 p-4 backdrop-blur-md sm:p-8"
             @click.self="emit('close')"
         >
-            <div class="relative flex w-full max-w-5xl flex-col items-center">
+            <div class="relative flex w-full max-w-7xl flex-col items-center">
                 <button
                     type="button"
                     class="absolute right-0 top-0 rounded-full bg-white/5 px-4 py-2 text-3xl leading-none text-slate-300 transition hover:bg-white/10 hover:text-white"

@@ -3,6 +3,7 @@ import { useRoute, useRouter } from 'vue-router';
 import { toast } from 'vue3-toastify';
 import { useLocale } from './useLocale';
 import { buildThumbnailUrl, extractVideoId, preloadImage } from '../utils/youtube';
+import { isUrl } from '../utils/data-helpers.js';
 
 export function useYouTubeThumbnail() {
     const route = useRoute();
@@ -26,10 +27,21 @@ export function useYouTubeThumbnail() {
             return routeVideoId;
         }
 
-        const queryValue = route.query.v;
+        const queryValue =
+            route.query.v || route.query.video || route.query.id || route.query.url || '';
 
         if (Array.isArray(queryValue)) {
-            return queryValue[0] ?? '';
+            const firstValue = queryValue[0] ?? '';
+
+            if (isUrl(firstValue)) {
+                return extractVideoId(firstValue);
+            }
+
+            return firstValue;
+        }
+
+        if (typeof queryValue === 'string' && isUrl(queryValue)) {
+            return extractVideoId(queryValue);
         }
 
         if (typeof queryValue === 'string') {
@@ -116,10 +128,11 @@ export function useYouTubeThumbnail() {
         },
         {
             immediate: true,
-        }
+        },
     );
 
     return {
+        currentVideoId,
         inputQuery,
         thumbUrl,
         isLoading,

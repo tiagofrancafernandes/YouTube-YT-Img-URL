@@ -22,11 +22,16 @@ body {
         sans-serif;
     background:
         radial-gradient(circle at top, rgba(34, 211, 238, 0.16), transparent 30%),
-        radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.14), transparent 32%), #020617;
+        radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.14), transparent 32%),
+        #020617;
     color: #e2e8f0;
 }
 
 ::selection {
     background: rgba(34, 211, 238, 0.28);
     color: #f8fafc;
+}
+
+button:not([disabled]) {
+    @apply cursor-pointer;
 }
