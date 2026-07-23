@@ -1,12 +1,7 @@
 <template>
-    <section
-        class="rounded-3xl border border-white/10 bg-slate-950/40 p-4 shadow-lg shadow-slate-950/20 sm:p-5"
-    >
+    <section class="rounded-3xl border border-white/10 bg-slate-950/40 p-4 shadow-lg shadow-slate-950/20 sm:p-5">
         <div class="flex flex-col gap-3 sm:flex-row">
-            <label
-                class="sr-only"
-                for="youtube-input"
-            >
+            <label class="sr-only" for="youtube-input">
                 {{ t('search.label') }}
             </label>
 
@@ -18,7 +13,7 @@
                 class="min-h-12 flex-1 rounded-2xl border border-white/10 bg-slate-900/80 px-4 py-3 text-slate-100 placeholder:text-slate-500 shadow-inner outline-none transition focus:border-cyan-400/50 focus:ring-2 focus:ring-cyan-400/30"
                 @input="onInput"
                 @keyup.enter="emit('search')"
-            >
+            />
 
             <button
                 type="button"
@@ -45,10 +40,7 @@ defineProps({
     },
 });
 
-const emit = defineEmits([
-    'update:modelValue',
-    'search',
-]);
+const emit = defineEmits(['update:modelValue', 'search']);
 
 const { t } = useLocale();
 

@@ -3,10 +3,7 @@
         v-if="src && !loading"
         class="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-lg shadow-slate-950/20"
     >
-        <label
-            class="mb-2 block text-sm font-semibold text-slate-200"
-            for="thumbnail-url"
-        >
+        <label class="mb-2 block text-sm font-semibold text-slate-200" for="thumbnail-url">
             {{ t('urlCard.title') }}
         </label>
 
@@ -41,9 +38,7 @@ defineProps({
     },
 });
 
-const emit = defineEmits([
-    'copy',
-]);
+const emit = defineEmits(['copy']);
 
 const { t } = useLocale();
 </script>

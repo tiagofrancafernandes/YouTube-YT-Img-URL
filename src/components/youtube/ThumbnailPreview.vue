@@ -9,10 +9,7 @@
         ]"
         @click="onOpen"
     >
-        <div
-            v-if="loading"
-            class="absolute inset-0 flex items-center justify-center bg-slate-800/90"
-        >
+        <div v-if="loading" class="absolute inset-0 flex items-center justify-center bg-slate-800/90">
             <span class="text-sm font-medium text-slate-300">
                 {{ t('preview.loading') }}
             </span>
@@ -23,12 +20,9 @@
             :src="src"
             :alt="alt"
             class="h-full w-full object-cover transition duration-300 group-hover:scale-[1.02]"
-        >
+        />
 
-        <div
-            v-else
-            class="flex h-full items-center justify-center"
-        >
+        <div v-else class="flex h-full items-center justify-center">
             <p class="px-6 text-center text-sm text-slate-400">
                 {{ t('preview.empty') }}
             </p>
@@ -70,9 +64,7 @@ const props = defineProps({
     },
 });
 
-const emit = defineEmits([
-    'open',
-]);
+const emit = defineEmits(['open']);
 
 const { t } = useLocale();
 const canOpen = computed(() => Boolean(props.src) && !props.loading);

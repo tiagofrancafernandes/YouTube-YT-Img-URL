@@ -3,6 +3,8 @@ import { locale } from '../composables/useLocale';
 import { getMessage } from '../utils/locale';
 import HomeView from '../views/HomeView.vue';
 
+const defaultTitle = 'YouTube Thumbnail Fetcher';
+
 const router = createRouter({
     history: createWebHistory(import.meta.env.BASE_URL),
     routes: [
@@ -11,7 +13,7 @@ const router = createRouter({
             name: 'home',
             component: HomeView,
             meta: {
-                title: 'YouTube MaxRes Thumbnail Fetcher',
+                title: defaultTitle,
             },
         },
         {
@@ -19,7 +21,7 @@ const router = createRouter({
             name: 'video',
             component: HomeView,
             meta: {
-                title: 'YouTube MaxRes Thumbnail Fetcher',
+                title: defaultTitle,
             },
         },
         {

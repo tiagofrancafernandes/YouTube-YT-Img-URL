@@ -79,10 +79,7 @@
 import { watch } from 'vue';
 import { locale, useLocale } from '../composables/useLocale';
 
-const {
-    setLocale,
-    t,
-} = useLocale();
+const { setLocale, t } = useLocale();
 
 watch(
     locale,
@@ -95,6 +92,6 @@ watch(
     },
     {
         immediate: true,
-    },
+    }
 );
 </script>

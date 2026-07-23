@@ -116,7 +116,7 @@ export function useYouTubeThumbnail() {
         },
         {
             immediate: true,
-        },
+        }
     );
 
     return {

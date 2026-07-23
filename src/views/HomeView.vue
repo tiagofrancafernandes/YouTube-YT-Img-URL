@@ -1,23 +1,11 @@
 <template>
     <AppLayout>
         <div class="space-y-6">
-            <ThumbnailSearchForm
-                v-model="inputQuery"
-                @search="handleSearch"
-            />
+            <ThumbnailSearchForm v-model="inputQuery" @search="handleSearch" />
 
-            <ThumbnailPreview
-                :show="hasAttemptedSearch"
-                :loading="isLoading"
-                :src="thumbUrl"
-                @open="openLightbox"
-            />
+            <ThumbnailPreview :show="hasAttemptedSearch" :loading="isLoading" :src="thumbUrl" @open="openLightbox" />
 
-            <ThumbnailUrlCard
-                :src="thumbUrl"
-                :loading="isLoading"
-                @copy="copyToClipboard"
-            />
+            <ThumbnailUrlCard :src="thumbUrl" :loading="isLoading" @copy="copyToClipboard" />
         </div>
     </AppLayout>
 

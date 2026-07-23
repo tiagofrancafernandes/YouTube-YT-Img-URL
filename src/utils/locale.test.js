@@ -1,11 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import {
-    LOCALE_STORAGE_KEY,
-    getLocaleFromStorage,
-    getMessage,
-    normalizeLocale,
-    saveLocaleToStorage,
-} from './locale';
+import { LOCALE_STORAGE_KEY, getLocaleFromStorage, getMessage, normalizeLocale, saveLocaleToStorage } from './locale';
 
 describe('locale helpers', () => {
     it('normalizes unsupported locales to the default locale', () => {

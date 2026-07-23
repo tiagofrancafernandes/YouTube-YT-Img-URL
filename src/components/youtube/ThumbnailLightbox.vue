@@ -19,19 +19,14 @@
                     :src="src"
                     :alt="t('lightbox.alt')"
                     class="max-h-[75vh] w-auto max-w-full rounded-[1.5rem] border border-white/10 object-contain shadow-2xl shadow-black/40"
-                >
+                />
 
                 <button
                     type="button"
                     class="mt-8 inline-flex items-center gap-2 rounded-2xl bg-cyan-500 px-8 py-3 font-semibold text-slate-950 transition hover:bg-cyan-400"
                     @click="emit('copy', src)"
                 >
-                    <svg
-                        class="h-5 w-5"
-                        fill="none"
-                        stroke="currentColor"
-                        viewBox="0 0 24 24"
-                    >
+                    <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path
                             stroke-linecap="round"
                             stroke-linejoin="round"
@@ -61,10 +56,7 @@ defineProps({
     },
 });
 
-const emit = defineEmits([
-    'close',
-    'copy',
-]);
+const emit = defineEmits(['close', 'copy']);
 
 const { t } = useLocale();
 </script>

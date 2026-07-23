@@ -1,14 +1,16 @@
-export const SUPPORTED_LOCALES = [
-    'en-US',
-    'pt-BR',
-];
+export const SUPPORTED_LOCALES = ['en-US', 'pt-BR'];
+
+export const defaultTitle = {
+    'en-US': 'YouTube Thumbnail Fetcher',
+    'pt-BR': 'Extrator de Miniatura YouTube',
+};
 
 export const DEFAULT_LOCALE = 'en-US';
 
 export const messages = {
     'en-US': {
         app: {
-            title: 'YouTube MaxRes Thumbnail Fetcher',
+            title: defaultTitle['en-US'],
             badge: 'YouTube Thumbnail Utility',
             subtitle: 'Fetch the max resolution thumbnail from any YouTube URL or video ID.',
             description:
@@ -47,7 +49,7 @@ export const messages = {
     },
     'pt-BR': {
         app: {
-            title: 'Extrator de Miniatura YouTube MaxRes',
+            title: defaultTitle['pt-BR'],
             badge: 'Utilitário de Miniaturas do YouTube',
             subtitle: 'Extraia a miniatura em maior resolução de qualquer URL ou ID do YouTube.',
             description:
